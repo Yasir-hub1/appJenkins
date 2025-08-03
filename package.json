@@ -1,0 +1,14 @@
+{
+  "name": "mi-app-jenkins",
+  "version": "1.0.0",
+  "description": "Mi primera app con Jenkins",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node test.js",
+    "build": "echo 'Build process completed successfully!'"
+  },
+  "keywords": ["jenkins", "nodejs", "ci-cd"],
+  "author": "Tu Nombre",
+  "license": "MIT"
+}
